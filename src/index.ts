@@ -8,6 +8,7 @@
 export * from './declarations'
 export * from './snapshot'
 export * from './head'
+export * from './dom'
 export * from './head-manager'
 export * from './server-loader'
 export * from './providers'
